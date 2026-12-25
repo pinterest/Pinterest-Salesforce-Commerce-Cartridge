@@ -154,7 +154,7 @@ PinterestLogger.prototype.logErrorFromAPIResponse = function (message, result, l
  * @param {string} message
  */
 PinterestLogger.prototype.logError = function (errorPayload, logSamplingEnum) {
-    var message = errorPayload ? String(errorPayload) : 'uncaptured logError messsage';
+    var message = errorPayload ? String(errorPayload) : 'uncaptured logError message';
     var additionalPayload = undefined;
 
     if (typeof errorPayload === 'string') {
