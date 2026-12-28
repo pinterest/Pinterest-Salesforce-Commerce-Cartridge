@@ -10,7 +10,7 @@ module.exports = require('dw/svc/LocalServiceRegistry').createService('pinterest
      * - Append the request HTTP query string as a URL parameter
      *
      * @param {dw.svc.HTTPService} svc - HTTP Service instance
-     * @param {Object} params - Additional paramaters
+     * @param {Object} params - Additional parameters
      * @returns {void}
      */
     createRequest: function (svc, data){

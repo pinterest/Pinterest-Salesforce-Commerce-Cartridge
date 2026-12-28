@@ -354,7 +354,7 @@ function handleDisconnection() {
             pinterestLoggingHelper.logError('Pinterest error: ' + integrationMsg);
         }
 
-        pinterestLoggingHelper.logInfo('Successs disconnecting Pinterest account'); // log before deleting access token
+        pinterestLoggingHelper.logInfo('Success disconnecting Pinterest account'); // log before deleting access token
         pinterestLoggingHelper.flushLogCache();
 
         //remove stored data
